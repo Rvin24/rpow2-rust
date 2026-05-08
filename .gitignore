@@ -1,0 +1,4 @@
+/target
+rpow2.db
+*.db
+.env
